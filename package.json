@@ -1,0 +1,12 @@
+{
+  "name": "india-compliance-kit",
+  "version": "0.1.0",
+  "description": "Small zero-dependency checks for Indian affiliate publishers. Not legal advice.",
+  "type": "module",
+  "bin": { "ick": "bin/ick.js" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/sunderbharathi/india-compliance-kit.git" },
+  "homepage": "https://github.com/sunderbharathi/india-compliance-kit"
+}

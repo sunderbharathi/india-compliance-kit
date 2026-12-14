@@ -1,0 +1,158 @@
+{
+  "version": "2026.12.14.1",
+  "jurisdiction": "IN",
+  "notice": "Not legal advice.",
+  "rules": [
+    {
+      "id": "ASCI-DISCLOSURE-UPFRONT",
+      "status": "verified",
+      "summary": "Put the disclosure where it is hard to miss.",
+      "check": "disclosure",
+      "source": {
+        "publisher": "ASCI",
+        "url": "https://www.ascionline.in/wp-content/uploads/2023/08/GUIDELINES-FOR-INFLUENCER-ADVERTISING-IN-DIGITAL-MEDIA.pdf",
+        "accessed": "2026-12-14",
+        "quote": "Disclosure must be upfront and prominent so that it is not missed by an average consumer."
+      },
+      "note": "Self-regulatory code for influencers, not law; applying it to affiliate sites is our reading. Latest version unknown. So is requiring it before the first affiliate link."
+    },
+    {
+      "id": "ASCI-DISCLOSURE-LABEL",
+      "status": "verified",
+      "summary": "Use a permitted label; \"Affiliate\" is one of them.",
+      "check": "manual",
+      "source": {
+        "publisher": "ASCI",
+        "url": "https://www.ascionline.in/wp-content/uploads/2023/08/GUIDELINES-FOR-INFLUENCER-ADVERTISING-IN-DIGITAL-MEDIA.pdf",
+        "accessed": "2026-12-14",
+        "quote": "Following is the list of disclosure labels permitted."
+      },
+      "note": "Self-regulatory code for influencers, not law; applying it to affiliate sites is our reading. Latest version unknown."
+    },
+    {
+      "id": "AMZ-STATEMENT",
+      "status": "verified",
+      "summary": "Clearly and prominently state this, or a substantially similar statement previously allowed.",
+      "check": "disclosure",
+      "source": {
+        "publisher": "Amazon Associates India",
+        "url": "https://affiliate-program.amazon.in/help/operating/agreement",
+        "accessed": "2026-12-14",
+        "quote": "As an Amazon Associate I earn from qualifying purchases."
+      }
+    },
+    {
+      "id": "AMZ-LINK-DISCLOSURE",
+      "status": "verified",
+      "summary": "Section 22 (Influencer Program), link-level disclosure.",
+      "check": "manual",
+      "source": {
+        "publisher": "Amazon Associates India",
+        "url": "https://affiliate-program.amazon.in/help/operating/agreement",
+        "accessed": "2026-12-14",
+        "quote": "It should be placed near any affiliate link or product review in a location that customers will notice easily."
+      }
+    },
+    {
+      "id": "AMZ-TAGGED-LINK",
+      "status": "verified",
+      "summary": "Special Links must use the tagged format.",
+      "check": "disclosure",
+      "source": {
+        "publisher": "Amazon Associates India",
+        "url": "https://affiliate-program.amazon.in/help/operating/agreement",
+        "accessed": "2026-12-14",
+        "quote": "properly utilize the special “tagged” link formats we provide"
+      },
+      "note": "The kit only checks that a tag= parameter exists."
+    },
+    {
+      "id": "AMZ-NO-CLOAKING",
+      "status": "verified",
+      "summary": "Do not obscure the URL of the site carrying Special Links.",
+      "check": "manual",
+      "source": {
+        "publisher": "Amazon Associates India",
+        "url": "https://affiliate-program.amazon.in/help/operating/policies",
+        "accessed": "2026-12-14",
+        "quote": "You will not cloak, hide, spoof, or otherwise obscure the URL of your site containing Special Links"
+      }
+    },
+    {
+      "id": "GOOGLE-REL-SPONSORED",
+      "status": "verified",
+      "summary": "Mark affiliate links rel=\"sponsored\".",
+      "check": "disclosure",
+      "source": {
+        "publisher": "Google Search Central",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links",
+        "accessed": "2026-12-14",
+        "quote": "Mark links that are advertisements or paid placements (commonly called paid links) with the sponsored value."
+      },
+      "note": "Search engine guidance, not law. Google also accepts nofollow; this kit asks for sponsored."
+    },
+    {
+      "id": "DPDP-PHASED",
+      "status": "verified",
+      "summary": "Rule 1: the DPDP Rules 2025 start in stages.",
+      "check": "manual",
+      "source": {
+        "publisher": "MeitY, Gazette of India, G.S.R. 846(E), 13 November 2025",
+        "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+        "accessed": "2026-12-14",
+        "quote": "Rules 3, 5 to 16, 22 and 23 shall come into force eighteen months after the date of publication of this Gazette."
+      }
+    },
+    {
+      "id": "DPDP-NOTICE",
+      "status": "verified",
+      "summary": "Rule 3: for consent-based processing, the notice must be understandable on its own.",
+      "check": "trackers",
+      "source": {
+        "publisher": "MeitY, Gazette of India, G.S.R. 846(E), 13 November 2025",
+        "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+        "accessed": "2026-12-14",
+        "quote": "be presented and be understandable independently of any other information"
+      },
+      "note": "Not yet in force; Rules 3, 5-16 start 18 months after 13 Nov 2025 (about May 2027) (Rule 1(4)). Applies to consent-based processing."
+    },
+    {
+      "id": "DPDP-BREACH",
+      "status": "verified",
+      "summary": "Rule 7: tell each affected person about a personal data breach without delay.",
+      "check": "manual",
+      "source": {
+        "publisher": "MeitY, Gazette of India, G.S.R. 846(E), 13 November 2025",
+        "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+        "accessed": "2026-12-14",
+        "quote": "intimate to each affected Data Principal, in a concise, clear and plain manner and without delay"
+      },
+      "note": "Not yet in force; Rules 3, 5-16 start 18 months after 13 Nov 2025 (about May 2027) (Rule 1(4))."
+    },
+    {
+      "id": "DPDP-GRIEVANCE-90D",
+      "status": "verified",
+      "summary": "Rule 14(3): publish a grievance response period of not more than ninety days, and meet it.",
+      "check": "manual",
+      "source": {
+        "publisher": "MeitY, Gazette of India, G.S.R. 846(E), 13 November 2025",
+        "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+        "accessed": "2026-12-14",
+        "quote": "within a reasonable period not exceeding ninety days under its grievance redressal system for responding to the grievances of Data Principals"
+      },
+      "note": "Not yet in force; Rules 3, 5-16 start 18 months after 13 Nov 2025 (about May 2027) (Rule 1(4))."
+    },
+    {
+      "id": "DPDP-ACT-TEXT",
+      "status": "unverified",
+      "summary": "The text of the DPDP Act 2023 was not checked, so no Act section is cited. Rules 1, 3, 7 and 14(3) are cited from the Gazette above.",
+      "check": "manual",
+      "source": {
+        "publisher": "MeitY",
+        "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+        "accessed": null,
+        "quote": null
+      }
+    }
+  ]
+}
